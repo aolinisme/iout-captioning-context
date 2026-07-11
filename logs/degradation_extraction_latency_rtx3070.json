@@ -1,0 +1,30 @@
+﻿{
+  "device": "cpu+cuda",
+  "cuda_name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "image_root": "uic_data/uic_val",
+  "split": "uic_val",
+  "limit_images": 128,
+  "feature": "30-D global + 2x2 regional RGB/brightness/contrast/color-cast statistics",
+  "results": [
+    {
+      "images": 128,
+      "total_s": 0.6206968000000002,
+      "ms_per_image_mean": 4.84810625,
+      "ms_per_image_p50": 4.820179687499996,
+      "ms_per_image_p90": 5.010581250000007,
+      "fps": 206.2198484026339,
+      "batch_size": 32,
+      "name": "Regional degradation token (CPU)"
+    },
+    {
+      "images": 128,
+      "total_s": 0.22357270000000007,
+      "ms_per_image_mean": 1.746031250000014,
+      "ms_per_image_p50": 1.7601453125000166,
+      "ms_per_image_p90": 1.8659843750000182,
+      "fps": 572.5207057927912,
+      "batch_size": 32,
+      "name": "Regional degradation token (CUDA)"
+    }
+  ]
+}

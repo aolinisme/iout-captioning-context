@@ -1,0 +1,67 @@
+{
+  "device": "cuda",
+  "cuda_name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "batch_size": 16,
+  "image_size": 224,
+  "seq_len": 20,
+  "vocab_size": 686,
+  "warmup": 20,
+  "repeat": 80,
+  "models": [
+    {
+      "model": "baseline",
+      "context_dim": 0,
+      "parameters": 13149422,
+      "teacher_forcing_ms_per_batch": 10.700863647460938,
+      "teacher_forcing_ms_per_image": 0.6688039779663086,
+      "teacher_forcing_fps": 1495.2064176424135,
+      "greedy_decode_ms_per_batch": 218.0368408203125,
+      "greedy_decode_ms_per_image": 13.627302551269532,
+      "greedy_decode_fps": 73.38209423601879
+    },
+    {
+      "model": "degradation_token_patch",
+      "context_dim": 0,
+      "parameters": 13894894,
+      "teacher_forcing_ms_per_batch": 14.733427429199219,
+      "teacher_forcing_ms_per_image": 0.9208392143249512,
+      "teacher_forcing_fps": 1085.9659150518257,
+      "greedy_decode_ms_per_batch": 295.7550048828125,
+      "greedy_decode_ms_per_image": 18.48468780517578,
+      "greedy_decode_fps": 54.098830910197805
+    },
+    {
+      "model": "yolo_object_patch",
+      "context_dim": 8,
+      "parameters": 14623470,
+      "teacher_forcing_ms_per_batch": 15.257395935058593,
+      "teacher_forcing_ms_per_image": 0.9535872459411621,
+      "teacher_forcing_fps": 1048.6717437302027,
+      "greedy_decode_ms_per_batch": 303.450439453125,
+      "greedy_decode_ms_per_image": 18.965652465820312,
+      "greedy_decode_fps": 52.72689678365608
+    },
+    {
+      "model": "mobileclip_scene_patch",
+      "context_dim": 14,
+      "parameters": 14628078,
+      "teacher_forcing_ms_per_batch": 16.0452392578125,
+      "teacher_forcing_ms_per_image": 1.0028274536132813,
+      "teacher_forcing_fps": 997.180518340325,
+      "greedy_decode_ms_per_batch": 301.2963623046875,
+      "greedy_decode_ms_per_image": 18.831022644042967,
+      "greedy_decode_fps": 53.103860523280794
+    },
+    {
+      "model": "scene_yolo_object_patch",
+      "context_dim": 22,
+      "parameters": 14634222,
+      "teacher_forcing_ms_per_batch": 15.392434692382812,
+      "teacher_forcing_ms_per_image": 0.9620271682739258,
+      "teacher_forcing_fps": 1039.4716833145214,
+      "greedy_decode_ms_per_batch": 301.2709228515625,
+      "greedy_decode_ms_per_image": 18.829432678222656,
+      "greedy_decode_fps": 53.108344637305976
+    }
+  ]
+}

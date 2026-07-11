@@ -1,0 +1,160 @@
+﻿{
+  "runs": [
+    {
+      "model": "baseline",
+      "seed": 115201,
+      "steps": 600,
+      "val_loss": 2.531948745250702,
+      "val_ppl": 12.577993574271112,
+      "simple_bleu1": 0.4823686079545455,
+      "simple_bleu2": 0.20865800865800865,
+      "official_predictions": 128,
+      "bleu1": 0.48549186128769606,
+      "bleu2": 0.31938998586687645,
+      "bleu3": 0.206587041930467,
+      "bleu4": 0.1306451203902416,
+      "rouge": 0.34440868090742344,
+      "cider": 0.18683422197713248,
+      "meteor": null,
+      "ptbtokenizer_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "meteor_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "path": "logs/official_runs/baseline_uicd_600step_seed115201.json"
+    },
+    {
+      "model": "degradation_token_constant",
+      "seed": 115201,
+      "steps": 600,
+      "val_loss": 2.4887242138385774,
+      "val_ppl": 12.04589832275768,
+      "simple_bleu1": 0.4159564393939394,
+      "simple_bleu2": 0.1620738636363636,
+      "official_predictions": 128,
+      "bleu1": 0.4170648464160976,
+      "bleu2": 0.2601752353380128,
+      "bleu3": 0.1598856513306639,
+      "bleu4": 0.10051749000375114,
+      "rouge": 0.2905765746246091,
+      "cider": 0.14928973779562604,
+      "meteor": null,
+      "ptbtokenizer_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "meteor_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "path": "logs/official_runs/degradation_token_constant_uicd_600step_seed115201.json"
+    },
+    {
+      "model": "degradation_token_patch",
+      "seed": 115201,
+      "steps": 600,
+      "val_loss": 2.4833212733268737,
+      "val_ppl": 11.980990555011351,
+      "simple_bleu1": 0.4213423295454545,
+      "simple_bleu2": 0.1784090909090909,
+      "official_predictions": 128,
+      "bleu1": 0.4218640504552054,
+      "bleu2": 0.274489461995116,
+      "bleu3": 0.18023755321769022,
+      "bleu4": 0.12085337532115979,
+      "rouge": 0.291385155012154,
+      "cider": 0.18976542068870933,
+      "meteor": null,
+      "ptbtokenizer_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "meteor_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "path": "logs/official_runs/degradation_token_patch_uicd_600step_seed115201.json"
+    },
+    {
+      "model": "mobileclip_scene_patch",
+      "seed": 115201,
+      "steps": 600,
+      "val_loss": 2.4601281762123106,
+      "val_ppl": 11.706311914543969,
+      "simple_bleu1": 0.5037988704004328,
+      "simple_bleu2": 0.23797123015873017,
+      "official_predictions": 128,
+      "bleu1": 0.5043783492194972,
+      "bleu2": 0.3479157971396327,
+      "bleu3": 0.23605987368885864,
+      "bleu4": 0.16232701778982647,
+      "rouge": 0.3493494325644655,
+      "cider": 0.23615645779919398,
+      "meteor": null,
+      "ptbtokenizer_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "meteor_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "path": "logs/official_runs/mobileclip_scene_patch_uicd_600step_seed115201.json"
+    },
+    {
+      "model": "scene_yolo_object_patch",
+      "seed": 115201,
+      "steps": 600,
+      "val_loss": 2.455008900165558,
+      "val_ppl": 11.646537204527489,
+      "simple_bleu1": 0.47718986742424235,
+      "simple_bleu2": 0.215301452020202,
+      "official_predictions": 128,
+      "bleu1": 0.47807637906614,
+      "bleu2": 0.3220551590548319,
+      "bleu3": 0.21307143907209447,
+      "bleu4": 0.14337972780675193,
+      "rouge": 0.3333854118075576,
+      "cider": 0.2206781163844622,
+      "meteor": null,
+      "ptbtokenizer_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "meteor_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "path": "logs/official_runs/scene_yolo_object_patch_uicd_600step_seed115201.json"
+    },
+    {
+      "model": "yolo_object_patch",
+      "seed": 115201,
+      "steps": 600,
+      "val_loss": 2.4788235068321227,
+      "val_ppl": 11.92722386277375,
+      "simple_bleu1": 0.48527462121212117,
+      "simple_bleu2": 0.21942978896103896,
+      "official_predictions": 128,
+      "bleu1": 0.48534667619693683,
+      "bleu2": 0.32698834282803596,
+      "bleu3": 0.21946515927604043,
+      "bleu4": 0.15029920999952795,
+      "rouge": 0.3431291866889933,
+      "cider": 0.20035483929871134,
+      "meteor": null,
+      "ptbtokenizer_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "meteor_error": {
+        "error": "FileNotFoundError",
+        "message": "[WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002"
+      },
+      "path": "logs/official_runs/yolo_object_patch_uicd_600step_seed115201.json"
+    }
+  ]
+}

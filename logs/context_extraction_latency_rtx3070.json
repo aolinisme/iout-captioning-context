@@ -1,0 +1,33 @@
+﻿{
+  "device": "cuda",
+  "cuda_name": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "image_root": "uic_data/uic_val",
+  "split": "uic_val",
+  "limit_images": 128,
+  "results": [
+    {
+      "name": "MobileCLIP-S1 scene context",
+      "images": 128,
+      "total_s": 0.8538566000000003,
+      "ms_per_image_mean": 6.670205468750004,
+      "ms_per_image_p50": 6.457114062500018,
+      "ms_per_image_p90": 8.097340625000005,
+      "fps": 149.9080758993957,
+      "batch_size": 32,
+      "prompts": 12
+    },
+    {
+      "name": "YOLOv11n objectness context",
+      "images": 128,
+      "total_s": 3.0117304999999988,
+      "ms_per_image_mean": 23.51723906250007,
+      "ms_per_image_p50": 22.325950000000816,
+      "ms_per_image_p90": 28.662659999999462,
+      "fps": 42.500482695911884,
+      "imgsz": 640,
+      "conf": 0.15,
+      "images_with_boxes": 84,
+      "avg_boxes": 1.296875
+    }
+  ]
+}
